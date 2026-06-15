@@ -1,0 +1,4 @@
+/home/exzra/Documents/projects/snc/build/CMakeFiles/snc.dir
+/home/exzra/Documents/projects/snc/build/CMakeFiles/snc-cli.dir
+/home/exzra/Documents/projects/snc/build/CMakeFiles/edit_cache.dir
+/home/exzra/Documents/projects/snc/build/CMakeFiles/rebuild_cache.dir

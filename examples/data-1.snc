@@ -1,0 +1,10 @@
+project {
+    name: "MyApp"
+    version: "1.0.0"
+    author: "John Doe"
+    website: "https://example.com"
+    license: "MIT"
+}
+
+dependencies {
+}

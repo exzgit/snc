@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsnc.a CMakeFiles/snc.dir/src/lexer.cpp.o CMakeFiles/snc.dir/src/data.cpp.o CMakeFiles/snc.dir/src/parser.cpp.o
+/usr/bin/ranlib libsnc.a
